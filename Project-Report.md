@@ -6,19 +6,19 @@ Dragster is a two player racing game where each player tries to reach the finish
 
 # Design
 
-## Description
+### Description
 The project consists of the following main modules: Controls.v, Dragster.v, Physics.v, scene.v, and vga_driver_to_frame_buffer.v. It also consists of several submodules.
 
-## Dragster.v
+### Dragster.v
 The top-level module that instantiates and connects all of the modules needed to run and display the game.
 
-## Graphics and Display
+### Graphics and Display
 Graphics and display output are handled by scene.v and vga_driver_to_frame_buffer.v. The scene.v module determines where each pixel is placed and which pixels need to change color based on the physics. Its outputs are then passed to vga_driver_to_frame_buffer.v, which displays them on screen.
 
-## Controls 
+### Controls 
 The controls use the switches and keys on the DE1-SoC. The keys handle movement, and the switches handle reset.
 
-## Physics
+### Physics
 Physics.v handles the game logic by calculating the speed and position of each car.
 
 # Results and Conclusion
