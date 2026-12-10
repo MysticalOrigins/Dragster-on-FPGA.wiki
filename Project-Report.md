@@ -21,6 +21,9 @@ The controls use the switches and keys on the DE1-SoC. The keys handle movement,
 ### Physics
 Physics.v handles the game logic by calculating the speed and position of each car.
 
+### Features
+The game has a countdown timer that lets the players know when to start. If the player presses the gas to early their engine blows and they cannot continue the race. The tachometer shows the rpm of the car, and if it is in the red for too long the engine blows. The seven segment display shows the time of the race and who won it. The car moves to the right based on how far it is in the race. The current gear the player is in is displayed on the screen. The player can shift up gears, but cannot down shift. When the engine blows the cars turn red. The game ends when either player reaches the end, or if both players engines blow.
+
 # Results and Conclusion
 We ended up with a game very faithful to Dragster. While it isn’t an exact copy, it plays very similarly and matches the aesthetics of it as well. The game can be played by two people at once, using just the keys and switches on the DE1-SoC. It is graphically scaled down compared to the original due to the limited amount of onboard memory. 
 
